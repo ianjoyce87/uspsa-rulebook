@@ -8,7 +8,7 @@ const readLocal=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key)
 const saveLocal=(key,v)=>{try{localStorage.setItem(key,JSON.stringify(v))}catch{}};
 let book=null,bytes=null,documentPdf=null,bookmarks=readLocal('rulebook-bookmarks',[]),view={type:'home'},importing=false,offlineReady=false,installPrompt=null,toastTimer,pdfRender=null,pdfToken=0,zoom=1;
 const official='https://uspsa.org/rules/';
-const cacheName='rulebook-app:'+new URL('./',location.href).pathname+':v3';
+const cacheName='rulebook-app:'+new URL('./',location.href).pathname+':v4';
 function notify(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,4200)}
 function openDialog(html){$('dialogContent').innerHTML=html;$('dialog').showModal()}
 $('closeDialog').onclick=()=>$('dialog').close();
