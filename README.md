@@ -17,3 +17,7 @@ PDF.js is distributed under Apache 2.0; see vendor/PDFJS-LICENSE.
 The extracted index is for convenience; the original PDF is authoritative. PDF layouts may change in future releases. Importing a replacement preserves bookmarks by rule number; verify each bookmark remains relevant. Only user-selected local PDFs are imported. Browser data can be cleared or evicted, so retain a copy of your PDF separately.
 
 When modifying app files, increment the cache version and all matching versioned asset URLs in sw.js, index.html and app.mjs. Ensure the navigation fallback and precached script and stylesheet use the same version. Updates are checked on launch and when returning online or to the app; the overview refreshes after a new worker activates, and other views offer an update button. Test import, search, original page rendering, installation and offline behavior on the published site.
+
+
+## Structured reference views
+The glossary and appendix/division tables are extracted on demand from the user-selected PDF’s accessibility tags, including already imported PDFs. Diagram and unsupported-layout pages are rendered locally from the original PDF. No edition-specific rule text, original USPSA website images, or extracted rule data is distributed. Unstructured PDFs fall back to the original pages.
