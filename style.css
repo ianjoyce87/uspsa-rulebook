@@ -15,3 +15,5 @@ button.primary,button.secondary{min-height:44px}
 @media(max-width:650px){.welcome .actions{display:grid;grid-template-columns:1fr;width:100%}.welcome .actions button{width:100%}.rule-actions{flex-wrap:wrap}.rule-top{align-items:start}.topbar #install{display:none}}
 
 .guide-devices{margin:18px 0}.guide-panel{margin-top:16px}.guide-steps{padding-left:1.6em;line-height:1.65;margin:12px 0 18px}.guide-steps li{padding-left:.25em;margin:0 0 9px}.guide-ready{display:grid;gap:8px;border-left:4px solid var(--accent);line-height:1.5}.guide-devices button{min-height:44px}.guide-panel .actions{margin-top:14px}
+
+.update-panel{margin-bottom:18px;border-left:4px solid var(--accent)}.update-panel[hidden]{display:none}.update-panel p{margin:8px 0 12px}
