@@ -61,27 +61,13 @@ button.primary,button.secondary{min-height:44px}
 .glossary-entry-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 .glossary-entry h3{font-size:calc(1.06rem * var(--reader-scale));margin:4px 0 7px;overflow-wrap:anywhere}
 .glossary-entry p{font-size:calc(1rem * var(--reader-scale));white-space:pre-line;line-height:1.65;margin:0}
-.division-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
-.division-card{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:left;padding:0;border:1px solid var(--border);border-radius:12px;background:var(--paper);overflow:hidden;min-width:0;transition:background .15s,border-color .15s}
+.division-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.division-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;text-align:left;padding:19px 20px;border:1px solid var(--border);border-radius:12px;background:var(--paper);min-width:0;min-height:116px;transition:background .15s,border-color .15s}
 .division-card:hover,.division-card:focus-visible{border-color:var(--accent);background:var(--accent-bg)}
-.division-art{height:126px;display:grid;place-items:center;position:relative;background:var(--accent-bg);color:var(--accent);overflow:hidden}
-.division-art .silhouette{width:164px;height:89px;position:relative;display:block;background:currentColor;opacity:.88;clip-path:polygon(4% 11%,94% 11%,98% 16%,98% 36%,64% 36%,61% 43%,51% 43%,49% 54%,40% 54%,33% 100%,7% 96%,19% 39%,4% 39%)}
-.division-art .silhouette-detail{position:absolute;display:block;width:29px;height:15px;left:calc(50% - 27px);top:20px;background:currentColor;clip-path:polygon(0 0,86% 0,100% 33%,100% 100%,0 100%);visibility:hidden}
-.division-art.open .silhouette{clip-path:polygon(1% 12%,99% 12%,99% 39%,65% 39%,61% 45%,53% 45%,50% 57%,39% 57%,32% 91%,39% 99%,5% 99%,1% 92%,10% 39%,1% 39%)}
-.division-art.open .silhouette-detail,.division-art.carry .silhouette-detail,.division-art.limitedoptics .silhouette-detail{visibility:visible}
-.division-art.limited .silhouette{clip-path:polygon(3% 10%,99% 10%,99% 36%,63% 36%,59% 44%,50% 44%,48% 54%,39% 54%,32% 91%,36% 98%,7% 98%,4% 91%,14% 37%,3% 37%)}
-.division-art.limited10 .silhouette{clip-path:polygon(3% 11%,97% 11%,99% 18%,99% 37%,63% 37%,58% 44%,49% 44%,46% 54%,40% 54%,32% 91%,34% 96%,8% 96%,18% 37%,3% 37%)}
-.division-art.production .silhouette{clip-path:polygon(6% 13%,94% 13%,97% 19%,97% 38%,67% 38%,61% 44%,52% 44%,49% 55%,42% 55%,32% 90%,9% 88%,21% 40%,6% 40%)}
-.division-art.single .silhouette{clip-path:polygon(6% 15%,98% 15%,98% 37%,65% 37%,61% 44%,52% 44%,48% 55%,40% 55%,30% 97%,12% 96%,22% 38%,6% 38%)}
-.division-art.revolver .silhouette{width:162px;clip-path:polygon(4% 22%,34% 22%,39% 14%,62% 14%,64% 20%,98% 20%,98% 35%,66% 35%,63% 48%,55% 52%,47% 51%,43% 58%,34% 97%,13% 100%,6% 94%,10% 71%,22% 54%,26% 40%,4% 40%)}
-.division-art.revolver .silhouette-detail{visibility:visible;width:23px;height:25px;left:calc(50% - 17px);top:36px;background:var(--accent-bg);opacity:.38;clip-path:polygon(18% 0,84% 0,100% 25%,100% 75%,84% 100%,18% 100%,0 75%,0 25%)}
-.division-art.carry .silhouette{clip-path:polygon(5% 13%,96% 13%,98% 19%,98% 38%,67% 38%,61% 45%,52% 45%,49% 55%,42% 55%,33% 91%,9% 91%,21% 39%,5% 39%)}
-.division-art.limitedoptics .silhouette{clip-path:polygon(2% 11%,98% 11%,98% 36%,64% 36%,60% 44%,52% 44%,49% 55%,41% 55%,33% 93%,37% 100%,6% 100%,4% 94%,16% 38%,2% 38%)}
-.division-art.carbine .silhouette{width:206px;height:82px;clip-path:polygon(0 23%,17% 23%,25% 31%,33% 31%,33% 18%,65% 18%,65% 25%,96% 25%,96% 22%,100% 22%,100% 38%,72% 38%,72% 42%,56% 42%,62% 73%,50% 78%,44% 43%,38% 43%,33% 66%,22% 65%,27% 40%,16% 39%,7% 55%,0 55%)}
-.division-card-body{display:grid;gap:5px;padding:15px 18px 17px}
-.division-card-body strong{font-size:1.15rem;line-height:1.35;padding-right:18px}
-.division-code{font-size:.76rem;color:var(--accent);font-weight:750}
-.division-arrow{position:absolute;right:14px;bottom:40px;font-size:25px;color:var(--accent)}
+.division-card-body{display:grid;gap:6px;min-width:0}
+.division-card-body strong{font-size:1.18rem;line-height:1.35;overflow-wrap:break-word}
+.division-code{font-size:.85rem;color:var(--accent);font-weight:750}
+.division-arrow{font-size:28px;color:var(--accent)}
 .division-note{margin-top:18px;line-height:1.55}
 @media(max-width:650px){
  .matrix-table{min-width:620px}
@@ -94,14 +80,8 @@ button.primary,button.secondary{min-height:44px}
  .division-table tbody tr>*:nth-child(3),.division-table tbody tr>*[colspan]{grid-column:1/-1;padding:6px 0 3px}
  .division-table tbody tr:last-child{border-bottom:0}
  .division-table tbody th:first-child{color:var(--accent)}
- .division-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .division-art{height:93px}
- .division-art .silhouette{transform:scale(.72)}
- .division-art .silhouette-detail{transform:scale(.72);top:10px}
- .division-art.revolver .silhouette-detail{top:26px}
- .division-card-body{padding:12px}
- .division-card-body strong{font-size:1rem}
- .division-arrow{bottom:32px;right:9px}
+ .division-grid{grid-template-columns:1fr;gap:10px}
+ .division-card{min-height:100px;padding:15px 18px}
  .glossary-letters button{min-width:36px;min-height:42px;padding:8px 9px}
 }
-@media(max-width:360px){.division-grid{grid-template-columns:1fr}.division-art{height:106px}.division-art .silhouette{transform:scale(.88)}}
+
