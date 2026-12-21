@@ -3,7 +3,7 @@
 An independent, unofficial, local-first reference for the USPSA Competition Rules PDF. No rulebook or extracted rule text is included in the repository.
 
 ## Use
-Download the current competition rulebook PDF yourself from the official USPSA rules page. Open the published GitHub Pages site and choose **Import rulebook PDF** to select your local file. The app does not download or distribute rulebook PDFs. Wait for **Offline ready** and import success before disconnecting. Use the app's **Install app** instructions for your device. Each device stores its own PDF, search index and bookmarks locally.
+Download the current competition rulebook PDF yourself from the official USPSA rules page. Open the published GitHub Pages site and choose **Import rulebook PDF** to select your local file. The app does not download or distribute rulebook PDFs. Wait for **Offline ready** and import success before disconnecting. Open **How to Use Offline** from the home screen or sidebar for step-by-step download, import, installation and offline testing instructions for iPhone/iPad, Android and computers. If the installed app does not show the imported PDF, open it online and import the saved file again. Each device stores its own PDF, search index and bookmarks locally.
 
 ## Publish on GitHub Pages
 These files form a buildless static app. Commit the contents of this directory to the repository's main branch. In the repository's Settings > Pages, choose Deploy from a branch, main, and / (root), then Save. GitHub Pages provides HTTPS, which is required for offline service workers. The .nojekyll file prevents unwanted processing. No server, API key or account is needed for end users.
