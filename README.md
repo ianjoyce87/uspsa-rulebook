@@ -1,2 +1,19 @@
-# uspsa-rulebook
-Unofficial offline USPSA rulebook reference application
+# Rulebook Offline
+
+An independent, unofficial, local-first reference for the USPSA Competition Rules PDF. No rulebook or extracted rule text is included in the repository.
+
+## Use
+Open the published GitHub Pages site, choose **Get official rulebook**, and follow the on-screen steps. Direct fetching depends on the official server's cross-origin policy; if unavailable, download the official PDF and choose it manually. Wait for **Offline ready** and import success before disconnecting. Use the app's **Install app** instructions for your device. Each device stores its own PDF, search index and bookmarks locally.
+
+## Publish on GitHub Pages
+These files form a buildless static app. Commit the contents of this directory to the repository's main branch. In the repository's Settings > Pages, choose Deploy from a branch, main, and / (root), then Save. GitHub Pages provides HTTPS, which is required for offline service workers. The .nojekyll file prevents unwanted processing. No server, API key or account is needed for end users.
+
+## Development
+Serve the repository root from a local HTTP server for desktop testing, e.g. `python3 -m http.server 8080`. The static app uses plain HTML, CSS, JavaScript modules, and vendored PDF.js; there is no build step. No copyrighted rulebook content is bundled.
+
+PDF.js is distributed under Apache 2.0; see vendor/PDFJS-LICENSE.
+
+## Important limitations
+The extracted index is for convenience; the original PDF is authoritative. PDF layouts may change in future releases. Importing a replacement preserves bookmarks by rule number; verify each bookmark remains relevant. Direct official downloads can be blocked by CORS; use the manual PDF fallback. Browser data can be cleared or evicted, so retain a copy of your PDF separately.
+
+When modifying any app file, increment the cache version in sw.js and app.mjs, and regenerate the precache file list in sw.js. Test import, search, original page rendering, installation and offline behavior on the published site.
